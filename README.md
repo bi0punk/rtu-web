@@ -127,7 +127,7 @@ GitHub Actions (`.github/workflows/ci.yml`) ejecuta ruff lint + pytest sobre Pyt
 
 ## Seguridad
 
-- **Command injection:** Número validado con regex `^\d{7,15}$`; texto escapado via `shlex.quote()`
+- **Command injection:** Número validado con regex `^\+?\d{7,15}$`; texto escapado via `shlex.quote()`
 - **SSH:** Host key verification usa `RejectPolicy` (rechaza hosts desconocidos)
 - **API:** verificación de token en cabecera `X-API-Token`
 - Ejecutar detrás de reverse proxy con HTTPS en producción
